@@ -21,7 +21,7 @@
     """,
     'license': 'OPL-1',
     'support': 'teamxapp.dev@gmail.com',  
-    'price': 109.11,
+    'price': 59,
     'currency': 'USD',
   
 
@@ -94,7 +94,7 @@
 
     ],
 
-    'live_test_url': 'http://13.60.52.65:8069',
+    'live_test_url': 'https://studiova.xappco.site/',
     'installable': True,
     'auto_install': False,
     'application': False,

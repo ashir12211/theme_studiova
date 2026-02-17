@@ -94,7 +94,7 @@
 
     ],
 
-    'live_test_url': 'https://studiova.xappco.site/',
+    'live_test_url': 'https://studiovax.xappco.site/',
     'installable': True,
     'auto_install': False,
     'application': False,
